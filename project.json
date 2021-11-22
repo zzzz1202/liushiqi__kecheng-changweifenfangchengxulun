@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "课程-常微分方程绪论",
+  "description": "无",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://surfer-modelling.cleword.cn/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://surfer.cleword.cn/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "课程-常微分方程绪论",
-  "description": ""
+  "cover": "https://static.cleword.cn/uploads/c90e2613/HbnbKlyDna3Z-PqHNdtWF.webp.jpg"
 }
